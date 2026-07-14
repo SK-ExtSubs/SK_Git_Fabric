@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "ProbeAndLoadWeatherData_20260713_1453",
+    "description": "Probes lakehouse paths and loads weather_data Delta table."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "75dc9021-8a4e-beb9-4b44-ed9c2b7f60dd"
+  }
+}

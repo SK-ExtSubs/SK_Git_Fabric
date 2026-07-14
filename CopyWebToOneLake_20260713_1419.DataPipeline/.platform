@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "CopyWebToOneLake_20260713_1419",
+    "description": "Pipeline shell for copying data from a web source into OneLake. Requires source URL/format to complete copy activity definition."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c73943ae-2777-8ba3-4d7c-829485157b18"
+  }
+}

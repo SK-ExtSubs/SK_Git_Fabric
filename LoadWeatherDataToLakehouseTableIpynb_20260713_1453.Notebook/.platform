@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "LoadWeatherDataToLakehouseTableIpynb_20260713_1453",
+    "description": "Loads Files/weather.parquet into the lakehouse Delta table weather_data."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f5a9db05-42d9-a4e0-495d-e5cb987116cb"
+  }
+}

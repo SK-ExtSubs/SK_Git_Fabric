@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Warehouse",
+    "displayName": "WebIngestWarehouse_20260713_1419",
+    "description": "Warehouse for curated web-ingested data"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3603056a-b8e9-9d0a-4fd4-10b5af4ed274"
+  }
+}
