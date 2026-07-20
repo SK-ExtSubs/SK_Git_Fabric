@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "AddInsertDateToWeatherData_20260714",
+    "description": "Adds and populates Insert_Date on weather_data with 2026-07-14."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b494bd0b-9447-b943-44c5-2616ecbf641e"
+  }
+}

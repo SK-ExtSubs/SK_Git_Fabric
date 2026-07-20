@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "RewriteWeatherDataWithInsertDate_20260714",
+    "description": "Rewrites weather_data with Insert_Date populated as 2026-07-14."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4eda69a5-b10c-b271-4223-650b29d06b86"
+  }
+}
